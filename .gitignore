@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+.DS_Store
+
+# Local incident-response evidence and runtime state.
+reports/*
+!reports/.gitkeep
+
+# Temporary icon preview generated during visual QA.
+resources/icon/icon_size_preview.png
