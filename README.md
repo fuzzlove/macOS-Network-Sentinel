@@ -1,5 +1,13 @@
 # macOS Network Sentinel
 
+MSAA
+Copyright © 2026 Liquidsky Network Security.
+All Rights Reserved.
+
+This software is proprietary and confidential.
+Unauthorized copying, modification, redistribution, or reverse engineering is prohibited except as expressly permitted by the applicable license agreement.
+----------
+
 **Real-time network visibility and threat-aware connection monitoring for macOS.**
 
 macOS Network Sentinel is a standalone defensive security app for quickly answering what a Mac is talking to, which processes are responsible, which local services are listening, what changed from a baseline, and what evidence should be exported for incident response.
